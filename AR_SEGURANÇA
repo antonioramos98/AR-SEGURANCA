@@ -1,1 +1,279 @@
+┌──────────────────────────────────────────────────────────────┐
+│ 🛡️ AR_SEGURANÇA                         🔍 Buscar produtos   │
+│ Tecnologia que protege você e sua família.        👤 🛒      │
+├──────────────────────────────────────────────────────────────┤
+│ Câmeras │ Kits CFTV │ Alarmes │ Fechaduras │ Vídeo Porteiro │
+├──────────────────────────────────────────────────────────────┤
+│                                                              │
+│       🔥 PROTEJA SUA CASA E SEU NEGÓCIO                     │
+│                                                              │
+│       Câmeras e equipamentos de segurança                    │
+│       com tecnologia e qualidade                             │
+│                                                              │
+│                 [ VER PRODUTOS ]                             │
+│                                                              │
+├──────────────────────────────────────────────────────────────┤
+│                  PRODUTOS EM DESTAQUE                        │
+│                                                              │
+│  ┌──────────┐  ┌──────────┐  ┌──────────┐  ┌──────────┐    │
+│  │ 📷       │  │ 📷       │  │ 🎥       │  │ 🔐       │    │
+│  │ Câmera   │  │ Câmera   │  │ Kit CFTV │  │ Fechadura│    │
+│  │ IP       │  │ Wi-Fi    │  │ 4 câmeras│  │ Digital  │    │
+│  │ R$ xxx   │  │ R$ xxx   │  │ R$ xxx   │  │ R$ xxx   │    │
+│  │[Comprar] │  │[Comprar] │  │[Comprar] │  │[Comprar] │    │
+│  └──────────┘  └──────────┘  └──────────┘  └──────────┘    │
+├──────────────────────────────────────────────────────────────┤
+│ 🚚 Entrega segura │ 🔒 Compra segura │ 💳 Pix e cartão      │
+└──────────────────────────────────────────────────────────────┘
+AR_Segurança
+────────────────────────────────────────────────────
 
+Câmera IP Full HD 2MP
+
+┌─────────────────┐
+│                 │
+│   FOTO PRODUTO  │
+│                 │
+└─────────────────┘
+
+★ ★ ★ ★ ★
+
+Câmera IP Full HD 2MP
+R$ 299,90
+
+✓ Full HD 1080p
+✓ Visão noturna
+✓ Detecção de movimento
+✓ Acesso pelo celular
+✓ Instalação interna/externa
+
+Quantidade:  [-] 1 [+]
+
+[ 🛒 ADICIONAR AO CARRINHO ]
+
+[ ⚡ COMPRAR AGORA ]
+
+Pagamento:
+Pix | Cartão                 MEU CARRINHO
+
+┌──────────────────────────────────────────────┐
+│ Produto                Qtd.       Valor     │
+├──────────────────────────────────────────────┤
+│ 📷 Câmera IP 2MP         2       R$ 599,80 │
+│ 📦 Kit CFTV              1       R$ 899,90 │
+├──────────────────────────────────────────────┤
+│ Subtotal                         R$ 1.499,70│
+│ Frete                            R$    30,00│
+│ TOTAL                            R$ 1.529,70│
+│                                              │
+│          [ FINALIZAR COMPRA ]                │
+└──────────────────────────────────────────────┘CARRINHO
+   ↓
+IDENTIFICAÇÃO
+   ↓
+ENDEREÇO
+   ↓
+ENTREGA
+   ↓
+PAGAMENTO
+   ↓
+CONFIRMAÇÃOFINALIZAR PEDIDO
+
+Dados do cliente
+Nome
+CPF/CNPJ
+Telefone
+E-mail
+
+Endereço
+CEP
+Rua
+Número
+Bairro
+Cidade
+Estado
+
+Forma de pagamento
+
+○ PIX
+○ CARTÃO
+
+                 TOTAL
+              R$ 1.529,70
+
+              [ PAGAR PEDIDO ]✓ PEDIDO REALIZADO
+
+Pedido #AR-000125
+
+Pagamento confirmado
+
+Status:
+🟢 Pagamento
+🟡 Preparando
+⚪ Enviado
+⚪ Entregue
+
+[ ACOMPANHAR PEDIDO ]┌────────────────────────────────────────────────────────────┐
+│ 🛡️ AR_SEGURANÇA ADMIN                         👤 Admin    │
+├───────────────┬────────────────────────────────────────────┤
+│               │                                            │
+│ Dashboard     │              DASHBOARD                     │
+│               │                                            │
+│ Produtos      │ ┌──────────┐ ┌──────────┐ ┌──────────┐   │
+│ Categorias    │ │ VENDAS   │ │ PEDIDOS  │ │ CLIENTES │   │
+│ Estoque       │ │ R$ 8.540 │ │    32    │ │   184    │   │
+│ Pedidos       │ └──────────┘ └──────────┘ └──────────┘   │
+│ Clientes      │                                            │
+│ Cupons        │ Vendas nos últimos dias                    │
+│ Banners       │                                            │
+│ Configurações │             📈 GRÁFICO                     │
+│               │                                            │
+└───────────────┴────────────────────────────────────────────┘PRODUTOS
+
+[ + NOVO PRODUTO ]
+
+Produto              Estoque    Preço       Status
+────────────────────────────────────────────────────
+Câmera IP 2MP           25       R$299,90     🟢
+Câmera Wi-Fi            12       R$249,90     🟢
+Kit CFTV 4 câmeras       5       R$899,90     🟢
+DVR 8 canais             0       R$649,90     🔴USERS
+ ├── id
+ ├── name
+ ├── email
+ ├── password
+ └── role
+
+CUSTOMERS
+ ├── id
+ ├── name
+ ├── cpf
+ ├── phone
+ ├── email
+ └── address
+
+CATEGORIES
+ ├── id
+ ├── name
+ └── slug
+
+PRODUCTS
+ ├── id
+ ├── name
+ ├── description
+ ├── price
+ ├── stock
+ ├── category_id
+ ├── image
+ └── active
+
+ORDERS
+ ├── id
+ ├── customer_id
+ ├── total
+ ├── status
+ └── payment_status
+
+ORDER_ITEMS
+ ├── id
+ ├── order_id
+ ├── product_id
+ ├── quantity
+ └── price
+
+PAYMENTS
+ ├── id
+ ├── order_id
+ ├── method
+ ├── status
+ └── transaction_id
+
+CARTS
+ ├── id
+ └── customer_id
+
+CART_ITEMS
+ ├── id
+ ├── cart_id
+ ├── product_id
+ └── quantityAR-SEGURANCA
+│
+├── frontend/
+│   ├── React
+│   ├── Vite
+│   ├── Tailwind
+│   ├── React Router
+│   └── TanStack Query
+│
+├── backend/
+│   ├── Node.js
+│   ├── Express
+│   ├── Prisma
+│   ├── JWT
+│   ├── Zod
+│   └── Swagger
+│
+├── database/
+│   └── PostgreSQL
+│
+└── docs/
+    └── SwaggerPOST   /api/auth/register
+POST   /api/auth/login
+
+GET    /api/products
+GET    /api/products/:id
+POST   /api/products
+PUT    /api/products/:id
+DELETE /api/products/:id
+
+GET    /api/categories
+POST   /api/categories
+
+GET    /api/cart
+POST   /api/cart/items
+PUT    /api/cart/items/:id
+DELETE /api/cart/items/:id
+
+POST   /api/orders
+GET    /api/orders
+GET    /api/orders/:id
+
+POST   /api/payments
+
+GET    /api/admin/dashboard
+GET    /api/admin/customers
+GET    /api/admin/orders
+GET    /api/admin/productsADMIN
+  ↓
+Dashboard
+Produtos
+Estoque
+Pedidos
+Clientes
+Configurações
+
+CLIENTE
+  ↓
+Produtos
+Carrinho
+Checkout
+Pedidos
+Perfil                 INTERNET
+                    │
+                    ▼
+              ┌───────────┐
+              │  VERCEL   │
+              │ FRONTEND  │
+              └─────┬─────┘
+                    │
+                    ▼
+              ┌───────────┐
+              │  RAILWAY  │
+              │  BACKEND  │
+              └─────┬─────┘
+                    │
+                    ▼
+              ┌───────────┐
+              │ POSTGRES  │
+              │ DATABASE  │
+              └───────────┘
